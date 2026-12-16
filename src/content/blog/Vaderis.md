@@ -1,5 +1,5 @@
 ---
-title: "VADERIS"
+title: "VADERIS : VADER'S REDIS"
 description: "A blogging break, a questionable amount of C++, and one database later."
 pubDate: "2026-12-12"
 heroImage: "../../assets/VADERIS.png"
